@@ -110,3 +110,4 @@ for i in range(liczba_prezentow):
 
 # Wyświetlenie obrazka w Streamlit
 st.pyplot(fig)
+
