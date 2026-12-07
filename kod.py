@@ -110,27 +110,3 @@ for i in range(liczba_prezentow):
 
 # Wyświetlenie obrazka w Streamlit
 st.pyplot(fig)
-
-# Statystyki / teksty informacyjne pod spodem
-st.subheader("Podsumowanie:")
-if liczba_prezentow == 0:
-    st.warning("Mikołaj przynosi tylko rózgę... Popraw swoje zachowanie! 🪵")
-else:
-    st.success(f"Gratulacje! Otrzymujesz {liczba_prezentow} prezenty/ów! 🎁")
-"""
-
-requirements = """
-streamlit
-matplotlib
-"""
-
-with open('app.py', 'w', encoding='utf-8') as f:
-    f.write(app_code)
-
-with open('requirements.txt', 'w', encoding='utf-8') as f:
-    f.write(requirements)
-
-print("--- PLIK: app.py ---")
-print(app_code)
-print("--- PLIK: requirements.txt ---")
-print(requirements)
